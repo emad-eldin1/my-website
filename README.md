@@ -248,3 +248,4 @@ To add a server identifier (useful behind a load balancer), put a unique label i
 ## License
 
 This project is provided as-is for testing and educational purposes. You may use, modify, and distribute it freely. 
+This is a test in main after adding the footer branch
